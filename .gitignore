@@ -1,0 +1,6 @@
+# Full-resolution GIF exceeds GitHub's 100MB per-file limit.
+# Animation.gif in the repo is the compressed version (34 MB) used by the README.
+Animation_full.gif
+
+__pycache__/
+*.pyc
